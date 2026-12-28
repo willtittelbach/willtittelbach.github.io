@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm **William Tittelbach**, a second-year Biomedical Engineering student at the University of Iowa in Iowa City, Iowa. I'm passionate about medical device design, clinical instrumentation, and hands-on hardware prototyping.
+I'm **William Tittelbach**, a second-year Biomedical Engineering student at the University of Iowa in Iowa City, Iowa. I'm passionate about medical device design, bioimaging, and clinical instrumentation
 
-At University of Iowa Hospitals & Clinics, I work as a Cardiovascular Research Assistant collaborating with a clinical cardiologist to design and prototype an ultra-fine cardiovascular guidewire insert for more accurate artery measurements. Outside of research, I'm an active member of the Biomedical Engineering Student Society (BMESS) and build personal hardware projects—ranging from a force-sensing laparoscopic grasper to an Arduino-based pulse oximeter prototype.
+At University of Iowa Hospitals & Clinics, I work as a Cardiovascular Research Assistant collaborating with a interventional cardiologist to design and prototype an ultra-fine cardiovascular guidewire insert for more accurate artery measurements. Outside of research, I'm an active member of the Biomedical Engineering Student Society (BMESS) and build custom hardware projects related to clinical instrumentation.
 
 Feel free to explore my [projects](/projects/) or view my [CV](/cv/) to learn more about my coursework, research, and engineering experience.
