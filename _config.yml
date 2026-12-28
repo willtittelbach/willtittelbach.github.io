@@ -3,17 +3,17 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Alex
+first_name: William
 middle_name:
-last_name: Morgan
+last_name: Tittelbach
 contact_note: >
-  Open to engineering collaborations, systems architecture discussions, and interesting technical problems.
+  Always happy to connect about biomedical engineering and various medical devices. Currently seeking Summer 2027 internships
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Engineering portfolio showcasing systems architecture, software projects, and technical experience.
+  Engineering portfolio showcasing biomedical engineering projects and work experience
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: engineering, portfolio, software engineering, systems, projects # add your own keywords or leave empty
+keywords: engineering, portfolio, biomedical engineering, resume, projects # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚙️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
