@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Biomedical Engineering</p>
     <p>Iowa City, Iowa</p>
-    <p><a href="mailto:you@example.com">you@example.com</a></p>
+    <p><a href="mailto:will-tittelbach@uiowa.edu">will-tittelbach@uiowa.edu</a></p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome! I'm **William Tittelbach**, a second-year Biomedical Engineering student in Iowa City, Iowa.
+I'm **William Tittelbach**, a second-year Biomedical Engineering student at the University of Iowa in Iowa City, Iowa. I'm passionate about medical device design, clinical instrumentation, and hands-on hardware prototyping.
 
-Currently, I work on distributed storage, observability pipelines, and performance-critical backend services. Previously, I contributed to cloud-native runtime tooling and open-source developer utilities.
+At University of Iowa Hospitals & Clinics, I work as a Cardiovascular Research Assistant collaborating with a clinical cardiologist to design and prototype an ultra-fine cardiovascular guidewire insert for more accurate artery measurements. Outside of research, I'm an active member of the Biomedical Engineering Student Society (BMESS) and build personal hardware projects—ranging from a force-sensing laparoscopic grasper to an Arduino-based pulse oximeter prototype.
 
-Explore my [projects](/projects/) to see selected engineering work and architecture write-ups, or view my [CV](/cv/) for my experience and technical background.
+Feel free to explore my [projects](/projects/) or view my [CV](/cv/) to learn more about my coursework, research, and engineering experience.
