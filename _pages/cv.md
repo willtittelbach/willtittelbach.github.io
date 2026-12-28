@@ -4,9 +4,9 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 2
-cv_pdf: /assets/pdf/example_pdf.pdf # replace with your resume PDF or remove this line
+cv_pdf: /assets/pdf/W_Tittelbach_Resume.pdf
 cv_format: rendercv # options: rendercv, jsonresume
-description: Engineering experience, technical skills, education, and selected work.
+description: Biomedical Engineering student at the University of Iowa — experience, research, projects, and education.
 toc:
   sidebar: left
 ---
