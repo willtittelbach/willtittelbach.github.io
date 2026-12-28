@@ -2,15 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: Software & Systems Engineer · San Francisco, CA
+subtitle: Biomedical Engineering Student · Iowa City, Iowa
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Systems &amp; Infrastructure</p>
-    <p>San Francisco, CA</p>
+    <p>Biomedical Engineering</p>
+    <p>Iowa City, Iowa</p>
     <p><a href="mailto:you@example.com">you@example.com</a></p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome! I'm **Alex Morgan**, a software and systems engineer focused on building reliable, high-throughput infrastructure, developer tools, and clean user-facing products.
+Welcome! I'm **William Tittelbach**, a second-year Biomedical Engineering student in Iowa City, Iowa.
 
 Currently, I work on distributed storage, observability pipelines, and performance-critical backend services. Previously, I contributed to cloud-native runtime tooling and open-source developer utilities.
 
