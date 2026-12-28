@@ -45,20 +45,24 @@ cv:
 
     Projects:
       - name: Force-Sensing Laparoscopic Grasper
-        summary: Personal Project — Custom laparoscopic instrument with force-sensing capabilities to minimize iatrogenic tissue injuries and accelerate surgical-skill acquisition for medical students.
+        summary: "*Personal Project*"
+        highlights:
+          - Currently developing a custom laparoscopic instrument with force-sensing capabilities to minimize iatrogenic tissue injuries and accelerate surgical-skill acquisition for medical students.
         start_date: 2026-01
         end_date: Present
 
       - name: Pulse Oximeter Prototype
-        summary: Personal Project — Biometric acquisition circuit with Arduino and C++ firmware for real-time data processing.
+        summary: "*Personal Project*"
         highlights:
+          - Engineered biometric acquisition circuit with Arduino and C++ firmware for real-time data processing.
           - Integrated a MAX30102 optical sensor via custom perf-board assembly and troubleshot I2C bus miscommunications.
         start_date: 2026-01
         end_date: 2026-12
 
       - name: Severed Limb Transportation Device
-        summary: Biomedical Engineering Student Society (BMESS) — Medical transport device prototype for efficient severed limb preservation.
+        summary: "*Biomedical Engineering Student Society (BMESS)*"
         highlights:
+          - Engineered a medical transport device prototype for efficient severed limb preservation.
           - Developed isolation compartments to prevent direct ice contact while cooling to prolong cold ischemia time.
           - Integrated direct EMS feedback to optimize functionality for emergency replantation scenarios.
         start_date: 2025-09
