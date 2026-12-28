@@ -5,7 +5,7 @@ permalink: /projects/
 description: Selected engineering projects, systems architecture, and open-source tools.
 nav: true
 nav_order: 1
-display_categories: [systems, tools]
+display_categories: [systems]
 horizontal: false
 ---
 

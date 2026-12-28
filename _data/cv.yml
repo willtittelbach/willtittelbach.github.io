@@ -23,24 +23,14 @@ cv:
         highlights:
           - "Honors & Awards: Dean's List (2026), National Scholars Award (2025–Current), Engineering Community of Scholars Award (2025–Current), Greg and Mettie Thomopulos Scholarship Recipient (2026)"
 
-      - institution: Neuqua Valley High School
-        location: Naperville, Illinois
-        area: High School Diploma
-        studyType: Diploma
-        start_date: 2021-08
-        end_date: 2025-05
-        score: "GPA (W/UW): 4.11 / 3.86 | SAT: 1400"
-        highlights:
-          - "Awards & Activities: Illinois State Scholar (2025), All-Conference Academic Award (2025), AP Scholar with Distinction, Rho Kappa Honor Society, Varsity Soccer & Volleyball"
-
     Experience:
       - company: University of Iowa Hospitals & Clinics
         position: Cardiovascular Research Assistant
         location: Iowa City, IA
         start_date: 2026-09
         end_date: Present
-        summary: Collaborated directly with a clinical cardiologist to design and prototype an ultra-fine cardiovascular guidewire insert to improve artery measurement accuracy.
         highlights:
+          - Collaborated directly with a clinical cardiologist to design and prototype an ultra-fine cardiovascular guidewire insert to improve artery measurement accuracy.
           - Engineered a custom copper-wire coiling mechanism with 1 mm spacing intervals, strictly adhering to a maximum outer diameter constraint of <= 0.032 inches to ensure anatomical compatibility.
           - Iteratively refined the device through hands-on prototyping to meet strict clinical standards.
 
@@ -73,16 +63,6 @@ cv:
           - Integrated direct EMS feedback to optimize functionality for emergency replantation scenarios.
         start_date: 2025-09
         end_date: 2025-12
-
-    Activities:
-      - company: Biomedical Engineering Student Society (BMESS)
-        position: Project Member
-        location: Iowa City, Iowa
-        start_date: 2025-09
-        end_date: Present
-        highlights:
-          - Co-developed a medical-device concept for the secure transport of amputated limbs, applying sterilization and tissue-preservation principles to support safe, effective handling during transit.
-          - Collaborated with a multidisciplinary peer team to develop and evaluate design concepts intended to improve conditions for limb replantation and increase the likelihood of successful surgical outcomes.
 
     Skills:
       - name: Technical Skills
