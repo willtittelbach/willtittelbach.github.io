@@ -1,0 +1,87 @@
+cv:
+  name: Alex Morgan
+  label: Software & Systems Engineer
+  email: you@example.com
+  location: San Francisco, CA
+  image: ""
+  summary: Software and systems engineer with experience designing distributed backend services, high-throughput data pipelines, and developer tooling.
+
+  social_networks:
+    - network: GitHub
+      username: willtittelbach
+    - network: LinkedIn
+      username: your-linkedin-username
+
+  sections:
+    Experience:
+      - company: Acme Cloud Systems
+        position: Senior Software Engineer
+        location: San Francisco, CA
+        start_date: 2023-03
+        end_date: Present
+        summary: Architected and scaled core distributed storage and observability services.
+        highlights:
+          - Designed a multi-region telemetry ingestion pipeline handling 1.2M events/sec with sub-second query latency.
+          - Reduced p99 service tail latency by 42% through zero-copy serialization and connection pooling.
+          - Mentored 4 engineers on systems design, incident response, and automated load testing.
+
+      - company: Northstar DevTools
+        position: Software Engineer
+        location: Seattle, WA
+        start_date: 2020-06
+        end_date: 2023-02
+        summary: Built developer-facing CLI tools, build caching infrastructure, and CI/CD integrations.
+        highlights:
+          - Implemented content-addressed remote build caching in Go, cutting average CI build times by 55%.
+          - Shipped cross-platform CLI diagnostics and profiling commands used by 15k+ weekly active developers.
+
+    Skills:
+      - name: Languages
+        keywords:
+          - Go
+          - Rust
+          - Python
+          - TypeScript
+          - SQL
+      - name: Systems & Infrastructure
+        keywords:
+          - Kubernetes
+          - Docker
+          - Terraform
+          - Kafka
+          - PostgreSQL
+          - Redis
+      - name: Observability & Tooling
+        keywords:
+          - OpenTelemetry
+          - Prometheus
+          - Grafana
+          - Linux eBPF
+          - GitHub Actions
+
+    Projects:
+      - name: Distributed KV Cache
+        summary: Raft-backed in-memory key-value store with snapshot compaction and Prometheus metrics.
+        highlights:
+          - Implemented leader election, log replication, and read-index linearizable reads in Go.
+        start_date: 2024-01
+        end_date: 2024-06
+        url: https://github.com/willtittelbach/distributed-kv-cache
+
+      - name: Telemetry Stream Pipeline
+        summary: High-throughput OpenTelemetry collector and Parquet sink for real-time trace analytics.
+        highlights:
+          - Built backpressure-aware batching and schema evolution in Rust.
+        start_date: 2023-05
+        end_date: 2023-11
+        url: https://github.com/willtittelbach/telemetry-pipeline
+
+    Education:
+      - institution: State University of Technology
+        location: San Francisco, CA
+        area: Computer Science
+        studyType: B.S.
+        start_date: 2016
+        end_date: 2020
+        highlights:
+          - Focus in Distributed Systems, Operating Systems, and Compilers.
